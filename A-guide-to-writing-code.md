@@ -1,26 +1,26 @@
-[* Объявление переменных](https://github.com/leonidlebedev/javascript-airbnb#references)
+1. [ Объявление переменных](https://github.com/leonidlebedev/javascript-airbnb#references)
 
-[ * Объекты](https://github.com/leonidlebedev/javascript-airbnb#objects)
+2. [  Объекты](https://github.com/leonidlebedev/javascript-airbnb#objects)
 
-[* Массивы](https://github.com/leonidlebedev/javascript-airbnb#arrays)
+3. [ Массивы](https://github.com/leonidlebedev/javascript-airbnb#arrays)
 
-[* Строки](https://github.com/leonidlebedev/javascript-airbnb#strings)
+4. [ Строки](https://github.com/leonidlebedev/javascript-airbnb#strings)
 
-[* Функции](https://github.com/leonidlebedev/javascript-airbnb#functions)
+5. [ Функции](https://github.com/leonidlebedev/javascript-airbnb#functions)
 
-[* Стрелочные функции](https://github.com/leonidlebedev/javascript-airbnb#arrow-functions)
+6. [ Стрелочные функции](https://github.com/leonidlebedev/javascript-airbnb#arrow-functions)
 
-[* Свойства](https://github.com/leonidlebedev/javascript-airbnb#properties)
+7. [ Свойства](https://github.com/leonidlebedev/javascript-airbnb#properties)
 
-[* Переменные](https://github.com/leonidlebedev/javascript-airbnb#properties)
+8. [ Переменные](https://github.com/leonidlebedev/javascript-airbnb#properties)
 
-[* Блоки](https://github.com/leonidlebedev/javascript-airbnb#blocks)
+9. [ Блоки](https://github.com/leonidlebedev/javascript-airbnb#blocks)
 
-[* Комментарии](https://github.com/leonidlebedev/javascript-airbnb#comments)
+10. [ Комментарии](https://github.com/leonidlebedev/javascript-airbnb#comments)
 
-[* Пробелы](https://github.com/leonidlebedev/javascript-airbnb#whitespace)
+11. [ Пробелы](https://github.com/leonidlebedev/javascript-airbnb#whitespace)
 
-[* Точка с запятой](https://github.com/leonidlebedev/javascript-airbnb#semicolons)
+12. [ Точка с запятой](https://github.com/leonidlebedev/javascript-airbnb#semicolons)
 
-[* Соглашение об именовании](https://github.com/leonidlebedev/javascript-airbnb#naming-conventions)
+13. [ Соглашение об именовании](https://github.com/leonidlebedev/javascript-airbnb#naming-conventions)
 
