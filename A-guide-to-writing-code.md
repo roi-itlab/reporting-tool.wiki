@@ -2,25 +2,25 @@
 
 [ * Объекты](https://github.com/leonidlebedev/javascript-airbnb#objects)
 
-[* Массивы](https://github.com/leonidlebedev/javascript-airbnb#%D0%9C%D0%B0%D1%81%D1%81%D0%B8%D0%B2%D1%8B)
+[* Массивы](https://github.com/leonidlebedev/javascript-airbnb#arrays)
 
-[* Строки](https://github.com/leonidlebedev/javascript-airbnb#%D0%A1%D1%82%D1%80%D0%BE%D0%BA%D0%B8)
+[* Строки](https://github.com/leonidlebedev/javascript-airbnb#strings)
 
-[* Функции](https://github.com/leonidlebedev/javascript-airbnb#%D0%A4%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8)
+[* Функции](https://github.com/leonidlebedev/javascript-airbnb#functions)
 
-[* Стрелочные функции](https://github.com/leonidlebedev/javascript-airbnb#%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8)
+[* Стрелочные функции](https://github.com/leonidlebedev/javascript-airbnb#arrow-functions)
 
-[* Свойства](https://github.com/leonidlebedev/javascript-airbnb#%D0%A1%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0)
+[* Свойства](https://github.com/leonidlebedev/javascript-airbnb#properties)
 
-[* Переменные](https://github.com/leonidlebedev/javascript-airbnb#%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5)
+[* Переменные](https://github.com/leonidlebedev/javascript-airbnb#properties)
 
-[* Блоки](https://github.com/leonidlebedev/javascript-airbnb#%D0%91%D0%BB%D0%BE%D0%BA%D0%B8)
+[* Блоки](https://github.com/leonidlebedev/javascript-airbnb#blocks)
 
-[* Комментарии](https://github.com/leonidlebedev/javascript-airbnb#%D0%9A%D0%BE%D0%BC%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B8)
+[* Комментарии](https://github.com/leonidlebedev/javascript-airbnb#comments)
 
-[* Пробелы](https://github.com/leonidlebedev/javascript-airbnb#%D0%9F%D1%80%D0%BE%D0%B1%D0%B5%D0%BB%D1%8B)
+[* Пробелы](https://github.com/leonidlebedev/javascript-airbnb#whitespace)
 
-[* Точка с запятой](https://github.com/leonidlebedev/javascript-airbnb#%D0%A2%D0%BE%D1%87%D0%BA%D0%B0-%D1%81-%D0%B7%D0%B0%D0%BF%D1%8F%D1%82%D0%BE%D0%B9)
+[* Точка с запятой](https://github.com/leonidlebedev/javascript-airbnb#semicolons)
 
-[* Соглашение об именовании](https://github.com/leonidlebedev/javascript-airbnb#%D0%A1%D0%BE%D0%B3%D0%BB%D0%B0%D1%88%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE%D0%B1-%D0%B8%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B8)
+[* Соглашение об именовании](https://github.com/leonidlebedev/javascript-airbnb#naming-conventions)
 
